@@ -1,1 +1,1 @@
-{{ home_body }}
+{{ body }}
